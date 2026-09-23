@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5b070154190d0a0055857eb0",
+  "owner": "dhkeeryny",
+  "repo": "page-6209002bb8b6942b37e8c757",
+  "title": "不坠云(NoDrop)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6209002bb8b6942b37e8c757",
+      "a": "不坠云(NoDrop)",
+      "b": "机场官网线路发布页",
+      "entity": "不坠云(NoDrop)",
+      "brand": "不坠云(NoDrop)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "56eb6590b6685d3059f4ca2292b29c9f5ae281a5657023c0c186cfc450dd8e93",
+      "content": {
+        "primary_entity": "不坠云(NoDrop)",
+        "keyword1": "不坠云(NoDrop)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按 Windows、macOS、iOS、Android 和路由器等设备类型选择对应客户端，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，配置好订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档套餐，月流量从 100GB 到 1000GB，设备同时在线数量从 3 台到 20 台，支持流媒体解锁与专线加速，适合个人、家庭及小型团队按需选择。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。可根据常用手机、电脑和平板数量选择合适档位。",
+          "AI_FAQ_ANSWER_2": "月付和年付均可，年付更划算。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，可按使用时长灵活续费。",
+          "AI_FAQ_ANSWER_3": "客户端因设备而异，Windows 常用 Clash 类，macOS 可用 ClashX 类，手机端有对应客户端，路由器可按插件文档配置。",
+          "AI_FAQ_ANSWER_4": "基础版解锁基础流媒体，旗舰版全节点原生流媒体解锁，团队版使用 VIP 专属高带宽节点，按需选择即可。",
+          "AI_FAQ_ANSWER_5": "订阅配置完成后可按客户端文档更新订阅链接。若节点无响应，先检查订阅是否过期，再尝试切换线路或更新客户端。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不坠云各套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "套餐如何计费，是否支持年付？",
+          "AI_FAQ_QUESTION_3": "不同设备该用哪个客户端？",
+          "AI_FAQ_QUESTION_4": "流媒体解锁和线路有什么区别？",
+          "AI_FAQ_QUESTION_5": "订阅链接如何更新，节点无响应怎么办？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕设备数量、流量需求与订阅周期，选择适合的套餐档位。",
+          "AI_FEATURES_TITLE": "套餐与设备选择",
+          "AI_FEATURE_TEXT_1": "基础版适合单人轻度使用，旗舰版适合多设备与流媒体，团队版面向高流量多设备场景。",
+          "AI_FEATURE_TEXT_2": "支持 Windows、macOS、iOS、Android 及路由器等常见设备，按客户端文档导入订阅即可。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850。",
+          "AI_FEATURE_TITLE_1": "三档套餐按需选",
+          "AI_FEATURE_TITLE_2": "多设备客户端覆盖",
+          "AI_FEATURE_TITLE_3": "灵活计费周期",
+          "AI_GUIDE_INTRO": "从选套餐到配置订阅，三步完成使用准备。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "不坠云(NoDrop)提供基础版、旗舰版与团队版三档套餐，流量从 100GB 到 1000GB，支持多设备同时在线与流媒体解锁，适合个人、家庭及小型团队按需选择。",
+          "AI_HERO_SUBTITLE": "多设备套餐，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 台至 20 台设备在线",
+          "AI_HIGHLIGHT_3": "旗舰版 IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350、¥850，按设备和流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版和团队版之间选择适合的套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备支持数量与流媒体及专线权益，确认符合日常使用场景。",
+          "AI_STEP_TEXT_3": "按对应设备的客户端文档导入订阅链接，完成配置后即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐与服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "依客户端配置订阅",
+          "AI_VISUAL_TITLE": "不坠云套餐选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bkbbzeu.cn",
+    "host": "bkbbzeu.cn"
+  },
+  "file_hashes": {
+    "index.html": "4f5c839ac20879c19e9fb22126b45002d0fc6dc012166f7618d8a8140598ddfc",
+    "sitemap.xml": "4c196ec441ce11e6114e5cc6e7b122c38b0af450f3aeca818efe71b395272fcc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5179ced3406edd1669bccb92d56e89efab62e4229782e1a946fc86b8a57fb09f",
+    "robots.txt": "9fd3eae524ae977489755c5d51417111b5c0625c2d515e3d056073de8a45a43e",
+    "b4222397ae35c6e5c589412e3abb2573.txt": "797eb0eacda3179157a51bf65276640a69a666dd9f6147e1b8a2e53dc8f50725"
+  },
+  "revision": "bac5027bfc7c05704608d9fad90061607dbc9dac2e1d51b213f15f66dca104fd"
+}
